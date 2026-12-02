@@ -24,7 +24,7 @@ O [Advent of Code](https://adventofcode.com) é um calendário de Advent da prog
 | Dia | Desafio | Solução |
 |---|---|---|
 | 01 | Galpão empoeirado | [dia01](dia01/) |
-| 02 | em breve | |
+| 02 | Terras agrícolas fulminantes | [dia02](dia02/) |
 | 03 | em breve | |
 | 04 | em breve | |
 | 05 | em breve | |
