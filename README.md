@@ -25,8 +25,8 @@ O [Advent of Code](https://adventofcode.com) é um calendário de Advent da prog
 |---|---|---|
 | 01 | Galpão empoeirado | [dia01](dia01/) |
 | 02 | Terras agrícolas fulminantes | [dia02](dia02/) |
-| 03 | em breve | |
-| 04 | em breve | |
+| 03 | Floresta Nebulosa | [dia03](dia03/) |
+| 04 | Cais Perigoso | [dia04](dia04/) |
 | 05 | em breve | |
 | 06 | em breve | |
 | 07 | em breve | |
