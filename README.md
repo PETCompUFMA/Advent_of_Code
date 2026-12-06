@@ -28,7 +28,7 @@ O [Advent of Code](https://adventofcode.com) é um calendário de Advent da prog
 | 03 | Floresta Nebulosa | [dia03](dia03/) |
 | 04 | Cais Perigoso | [dia04](dia04/) |
 | 05 | Fábrica Rítmica | [dia05](dia05/) |
-| 06 | em breve | |
+| 06 | Campo de Pouso Obscuro | [dia06](dia06/) |
 | 07 | em breve | |
 | 08 | em breve | |
 | 09 | em breve | |
