@@ -30,7 +30,7 @@ O [Advent of Code](https://adventofcode.com) é um calendário de Advent da prog
 | 05 | Fábrica Rítmica | [dia05](dia05/) |
 | 06 | Campo de Pouso Obscuro | [dia06](dia06/) |
 | 07 | em breve | |
-| 08 | em breve | |
+| 08 | Palavra de Passe | [dia08](dia08/) |
 | 09 | em breve | |
 | 10 | em breve | |
 | 11 | em breve | |
