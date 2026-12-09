@@ -31,7 +31,7 @@ O [Advent of Code](https://adventofcode.com) é um calendário de Advent da prog
 | 06 | Campo de Pouso Obscuro | [dia06](dia06/) |
 | 07 | em breve | |
 | 08 | Palavra de Passe | [dia08](dia08/) |
-| 09 | em breve | |
+| 09 | Salão Pacífico | [dia09](dia09/) |
 | 10 | em breve | |
 | 11 | em breve | |
 | 12 | em breve | |
